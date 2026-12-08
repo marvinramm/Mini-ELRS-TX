@@ -69,7 +69,17 @@ docs/images/              Pictures used in this README
 
 ## License
 
-© 2022 Marvin Ramm. The hardware design files, images and documentation are licensed under [CC BY 4.0](LICENSE): commercial use is allowed if you credit "Mini 2.4 GHz TX by Marvin Ramm" with a link to this repository. Details are in [LICENSING.md](LICENSING.md).
+The hardware design files, images and documentation are **open hardware** under [CC BY 4.0](LICENSE).
+
+| | |
+|---|---|
+| ✅ Private use | free |
+| ✅ Building, modifying and sharing it | free, with **attribution**: credit "Mini 2.4 GHz TX by Marvin Ramm" with a link to this repository |
+| ✅ **Commercial use** (selling boards or kits based on it) | **allowed**, with the same attribution |
+
+Details are in [LICENSING.md](LICENSING.md).
+
+Copyright © 2022 Marvin Ramm
 
 The ExpressLRS firmware is a separate project under GPL-3.0. "ExpressLRS" is a trademark of ExpressLRS LLC. This board is a community design and not an official ExpressLRS product.
 
