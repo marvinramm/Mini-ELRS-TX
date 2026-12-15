@@ -56,7 +56,7 @@ For the first upload, connect a 3.3 V USB-to-UART adapter to `TX`, `RX`, `GND` a
 
 ## Build
 
-The Gerber, drill and pick-and-place files are attached to the [release](https://github.com/marvinramm/ExpressLRS/releases). The parts are listed in the [BOM](hardware/mini-tx-rev1/Mini-ELRS-TX-REV1_BOM.csv). Order the PCB with 1.2 mm thickness.
+The Gerber, drill and pick-and-place files are attached to the [release](https://github.com/marvinramm/Mini-ELRS-TX/releases). The parts are listed in the [BOM](hardware/mini-tx-rev1/Mini-ELRS-TX-REV1_BOM.csv). Order the PCB with 1.2 mm thickness.
 
 ```
 hardware/mini-tx-rev1/    Schematic (PDF), BOM, EAGLE schematic and board in source/

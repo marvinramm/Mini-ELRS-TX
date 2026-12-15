@@ -1,6 +1,6 @@
 # Licensing
 
-**© 2022 Marvin Ramm** – https://github.com/marvinramm/ExpressLRS
+**© 2022 Marvin Ramm** – https://github.com/marvinramm/Mini-ELRS-TX
 
 The Mini 2.4 GHz TX is open hardware. You may use, modify, build, share and sell it, including commercially, **as long as you credit the author**.
 
@@ -15,7 +15,7 @@ Earlier versions of this repository were published under GPL 3.0. From now on th
 
 CC BY 4.0 requires attribution. Credit the author wherever you use or share the design, e.g. in your README, on the PCB silkscreen or in your documentation. Please use this text:
 
-> Based on "Mini 2.4 GHz TX" by Marvin Ramm – https://github.com/marvinramm/ExpressLRS – licensed under CC BY 4.0.
+> Based on "Mini 2.4 GHz TX" by Marvin Ramm – https://github.com/marvinramm/Mini-ELRS-TX – licensed under CC BY 4.0.
 
 Also state whether you made changes.
 
